@@ -1,5 +1,3 @@
-#Model
-
 1. User
 	- Username
 	- Password
