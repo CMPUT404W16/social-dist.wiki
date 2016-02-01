@@ -1,1 +1,1 @@
-[Feb 1st: User Stories Talk]
+[Feb 1st: User Stories Talk](https://github.com/CMPUT404W16/social-dist/wiki/Feb-1st:-Meeting)
