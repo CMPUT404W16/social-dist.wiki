@@ -1,25 +1,50 @@
 1. User
+	- ID *
+	- UUID
 	- Username
 	- Password
 	- Email
-	- Role (could be Admin, User...)
-	- Profile
-	- Posts
-
-2. Profile
+	- Role (could be Admin, User...) ~
+	- Posts ~
 	
-3. Post
+2. Post
+	- Post ID *
+	- User ID ~
 	- Title
-	- Author
+	- Text
+	- Images ~
+	- Markup
+	- Privacy ID ~
+
+3. Comment
+	- Post ID ~
+	- Comment ID *		
 	- Content
-	- Created Date
-	- Last Modified
-	- Privacy Setting
-	- Comments
+	- UID 
 
-4. Request
-	- Sender
-	- Receiver
-	- Status
+4. Images
+	- Image ID * 		
+	- Post ID ~
+	- Image file
+		
+5. Role
+	- Role ID *
+	- Role name
+	- Permissions
 
-5. Images
+6. Permission
+	- Permission ID *
+	- Permission name
+
+7. Privacy
+	- Privacy name
+	- Privacy ID *
+
+8. Friend
+	- FriendA ID *
+	- FriendB ID *
+
+9. Follow 
+	- Requester ID *
+	- Requestee ID *
+	- isRejected
