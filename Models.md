@@ -1,19 +1,19 @@
 1. User
 
-		- ID *
-		- UUID
+		- UID *
+		- UUID(Universal)
 
 		A. Local
 		
 				- Username
 				- Password
 				- Email
-				- Role (could be Admin, User...) ~
+				- Role (could be aAdmin, User...) ~
 				- Posts ~
 				
 		B. Remote
 		
-				- Node ID
+				- Node ID ~
 				- UID
 	
 2. Post
@@ -31,7 +31,7 @@
 		- Post ID ~
 		- Comment ID *		
 		- Content
-		- UID 
+		- UID ~
 
 4. Images
 
@@ -70,12 +70,13 @@
  
 		- Node ID *
 		- IP Address
+		- Auth code
 	
 11. API Request
  
 		- Request ID *
-		- Request Type
-		- Purpose
+		- HTTP Request Type
+		- Request Type(Add friends, delete friends...)
 
 12. Node API
  
