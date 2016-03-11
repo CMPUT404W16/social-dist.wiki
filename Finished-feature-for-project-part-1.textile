@@ -13,8 +13,9 @@ As an author, When I befriend someone it follows them, only when the other autho
 As an author, I want to know if I have friend requests.
 As an author I should be able to browse the public posts of everyone
 
+===========================================
 
-
+To Do:
 As an author, posts I create can link to images.
 As a server admin, I want to be able add, modify, and remove authors.
 As a server admin, I want to be able allow users to sign up but require my OK to finally be on my server
