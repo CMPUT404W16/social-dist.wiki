@@ -1,6 +1,6 @@
 Welcome to the social-dist wiki!
 
-[UML](#)
+[Doc](http://cmput404-docs.c70.io)
 
 [Meeting Records](https://github.com/CMPUT404W16/social-dist/wiki/Meeting-Records)
 
